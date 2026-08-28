@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cerberus Barbershop 710 — Sassari</title>
+  <meta name="description" content="Cerberus Barbershop 710, Sassari. Taglio, barba, taglio + shampoo. Prenota online con Yosef, Simone o Andrea.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="testata">
+    <a class="logo" href="#" aria-label="Cerberus, torna su">
+      <img class="logo-img" src="assets/img/logo.png" alt="" width="304" height="166">
+      <span>CERBERUS</span>
+    </a>
+    <button type="button" class="btn apri-wizard">Prenota</button>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" aria-label="Presentazione">
+    <div class="hero-sfondo" role="img" aria-label="La sala di Cerberus Barbershop: volta in mattoni bianchi e poltrone da barbiere"></div>
+    <p class="hero-occhiello">Barbershop · 710 · Sassari</p>
+    <h1>Cerbe<em>r</em>us</h1>
+    <p class="hero-sotto">Tre teste, una sola cura: la tua. Sotto la volta di Via Enrico Costa dal taglio alla barba.</p>
+    <div class="hero-azioni">
+      <button type="button" class="btn apri-wizard">Prenota il tuo posto<span class="btn-freccia" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="4" y1="12" x2="19" y2="12"></line><polyline points="13 6 19 12 13 18"></polyline></svg></span></button>
+      <a class="btn-ghost" href="#listino">Listino<span class="btn-freccia" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="4" y1="12" x2="19" y2="12"></line><polyline points="13 6 19 12 13 18"></polyline></svg></span></a>
+    </div>
+  </section>
+
+  <!-- ===================== LISTINO ===================== -->
+  <section id="listino" aria-labelledby="titolo-listino">
+    <div class="listino-punti" id="listino-punti" aria-hidden="true"></div>
+    <div class="colonna">
+      <h2 id="titolo-listino" class="titolo-sezione rivela">Listino</h2>
+      <div id="listino-config" class="rivela"></div>
+    </div>
+  </section>
+
+  <!-- ===================== LE TRE TESTE ===================== -->
+  <section id="barbieri" aria-labelledby="titolo-barbieri">
+    <div class="colonna">
+      <h2 id="titolo-barbieri" class="titolo-sezione rivela">Le tre teste</h2>
+      <div id="lista-barbieri"></div>
+    </div>
+  </section>
+
+  <!-- ===================== INFO ===================== -->
+  <section id="info" aria-labelledby="titolo-info">
+    <div class="colonna">
+      <h2 id="titolo-info" class="titolo-sezione rivela">Dove e quando</h2>
+      <div class="info-griglia">
+        <div class="info-blocco rivela">
+          <div class="info-blocco-testa">
+            <h3>Orari</h3>
+            <span class="stato-pill" id="stato-aperto"><i class="stato-pallino" aria-hidden="true"></i><span id="stato-testo"></span></span>
+          </div>
+          <table>
+            <tbody id="tabella-orari"></tbody>
+          </table>
+        </div>
+        <div class="info-blocco contatti rivela">
+          <h3>Contatti</h3>
+          <a class="contatto-riga" href="https://www.google.com/maps/search/?api=1&query=Cerberus+Barbershop+Via+Enrico+Costa+35+Sassari" target="_blank" rel="noopener">
+            <span class="contatto-icona" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s7-7.58 7-12A7 7 0 0 0 5 10c0 4.42 7 12 7 12z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span>
+            <span class="contatto-testo">
+              <span class="contatto-etichetta mono">Indirizzo</span>
+              <span class="contatto-valore">Via Enrico Costa, 35 — Sassari</span>
+            </span>
+            <svg class="contatto-freccia" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="12" x2="19" y2="12"></line><polyline points="13 6 19 12 13 18"></polyline></svg>
+          </a>
+          <a class="contatto-riga" href="tel:+393246243254">
+            <span class="contatto-icona" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.9 15.9 0 0 0 6.6 6.6l2.2-2.2c.28-.28.68-.38 1.05-.24.9.3 1.83.45 2.8.45.55 0 1 .45 1 1V20c0 .55-.45 1-1 1A17 17 0 0 1 3 5c0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 .97.15 1.9.45 2.8.14.37.04.77-.25 1.05z"></path></svg></span>
+            <span class="contatto-testo">
+              <span class="contatto-etichetta mono">Telefono</span>
+              <span class="contatto-valore">324 624 3254</span>
+            </span>
+            <svg class="contatto-freccia" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="12" x2="19" y2="12"></line><polyline points="13 6 19 12 13 18"></polyline></svg>
+          </a>
+          <div class="contatto-riga contatto-riga-statica">
+            <span class="contatto-icona" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></span>
+            <span class="contatto-testo">
+              <span class="contatto-etichetta mono">Instagram</span>
+              <span class="contatto-valore">
+                <a href="https://instagram.com/yosef_01_" target="_blank" rel="noopener">@yosef_01_</a> ·
+                <a href="https://instagram.com/simonecartaa" target="_blank" rel="noopener">@simonecartaa</a> ·
+                <a href="https://instagram.com/andreauras_" target="_blank" rel="noopener">@andreauras_</a>
+              </span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="fondo">
+    <span>Cerberus Barbershop 710 — Sassari</span>
+    <span class="mono">/// tre teste, un solo standard</span>
+  </footer>
+
+  <!-- ===================== WIZARD PRENOTAZIONE ===================== -->
+  <div id="wizard" hidden role="dialog" aria-modal="true" aria-label="Prenota un appuntamento">
+    <div class="wizard-pannello">
+
+      <div class="wizard-testa">
+        <button type="button" id="wizard-indietro" class="btn-icona" aria-label="Torna al passo precedente">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="20" y1="12" x2="5" y2="12"></line><polyline points="11 6 5 12 11 18"></polyline></svg>
+        </button>
+        <span class="titolo">Prenota da Cerberus <img class="titolo-logo" src="assets/img/logo.png" alt=""></span>
+        <button type="button" id="wizard-chiudi" class="btn-icona" aria-label="Chiudi la prenotazione">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"></line><line x1="18" y1="6" x2="6" y2="18"></line></svg>
+        </button>
+      </div>
+
+      <div class="progresso" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+      <div class="wizard-corpo">
+
+        <!-- Passo 1: servizio -->
+        <div class="passo" id="passo-1" hidden>
+          <h3 class="passo-titolo">Cosa facciamo?</h3>
+          <p class="passo-sotto">Scegli il servizio: il prezzo è quello che paghi, senza sorprese.</p>
+          <div id="lista-servizi-wizard" class="lista-scelte"></div>
+        </div>
+
+        <!-- Passo 2: barbiere -->
+        <div class="passo" id="passo-2" hidden>
+          <h3 class="passo-titolo">Con chi?</h3>
+          <p class="passo-sotto">Scegli la tua testa di fiducia, o lasciati assegnare il primo libero.</p>
+          <div id="lista-barbieri-wizard" class="lista-scelte"></div>
+        </div>
+
+        <!-- Passo 3: data e ora -->
+        <div class="passo" id="passo-3" hidden>
+          <h3 class="passo-titolo">Quando?</h3>
+          <p class="passo-sotto" id="sottotitolo-quando">Vedi solo gli orari davvero liberi.</p>
+          <div id="lista-giorni" aria-label="Scegli il giorno"></div>
+          <div id="lista-ore" aria-label="Scegli l'orario"></div>
+          <button type="button" id="avanti-3" class="btn btn-largo" disabled>Avanti</button>
+        </div>
+
+        <!-- Passo 4: dati e conferma -->
+        <div class="passo" id="passo-4" hidden>
+          <h3 class="passo-titolo">Ci siamo</h3>
+          <p class="passo-sotto">Controlla il riepilogo e lasciaci come chiamarti.</p>
+          <div id="riepilogo"></div>
+          <form id="form-dati" novalidate>
+            <div class="campo">
+              <label for="campo-nome">Nome</label>
+              <input id="campo-nome" name="nome" type="text" autocomplete="name" required>
+            </div>
+            <div class="campo">
+              <label for="campo-telefono">Telefono</label>
+              <input id="campo-telefono" name="telefono" type="tel" autocomplete="tel" inputmode="tel" required>
+            </div>
+            <p id="errore-form" class="errore" role="alert"></p>
+            <button type="submit" class="btn btn-largo">Conferma la prenotazione</button>
+          </form>
+        </div>
+
+        <!-- Successo -->
+        <div class="passo" id="passo-successo" hidden>
+          <div class="sigillo" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="4 13 9 18 20 6"></polyline></svg></div>
+          <h3>Sei dei nostri</h3>
+          <p id="successo-dettagli"></p>
+          <p class="successo-nota">Se non puoi più venire, chiamaci al 324 624 3254: il posto lo diamo a un'altra testa.</p>
+          <button type="button" id="successo-chiudi" class="btn btn-largo">Torna al sito</button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-contenitore" id="toast-contenitore" aria-live="assertive"></div>
+
+  <!-- ===================== LAVORI DEL BARBIERE ===================== -->
+  <div id="lavori" hidden role="dialog" aria-modal="true" aria-label="Lavori del barbiere">
+    <div class="lavori-sfondo" aria-hidden="true">
+      <div class="lavori-sfondo-strato" id="sfondo-strato-a"></div>
+      <div class="lavori-sfondo-strato" id="sfondo-strato-b"></div>
+    </div>
+    <div class="lavori-scena">
+      <button type="button" id="lavori-chiudi" class="btn-icona" aria-label="Chiudi">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"></line><line x1="18" y1="6" x2="6" y2="18"></line></svg>
+      </button>
+      <div class="ventaglio">
+        <div class="ventaglio-palco" id="ventaglio-palco"></div>
+        <div class="ventaglio-controlli">
+          <button type="button" class="btn-icona" id="ventaglio-prec" aria-label="Foto precedente">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="20" y1="12" x2="5" y2="12"></line><polyline points="11 6 5 12 11 18"></polyline></svg>
+          </button>
+          <div class="ventaglio-puntini" id="ventaglio-puntini"></div>
+          <button type="button" class="btn-icona" id="ventaglio-succ" aria-label="Foto successiva">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="12" x2="19" y2="12"></line><polyline points="13 6 19 12 13 18"></polyline></svg>
+          </button>
+        </div>
+      </div>
+      <div class="lavori-piede">
+        <h3 id="lavori-nome"></h3>
+        <button type="button" id="lavori-prenota" class="btn">Prenota</button>
+      </div>
+    </div>
+    <div class="foto-zoom" id="foto-zoom" hidden>
+      <button type="button" id="foto-zoom-chiudi" class="btn-icona" aria-label="Chiudi anteprima">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"></line><line x1="18" y1="6" x2="6" y2="18"></line></svg>
+      </button>
+      <img id="foto-zoom-img" src="" alt="">
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
